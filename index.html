@@ -8,6 +8,7 @@
 <meta property="og:title" content="Local Comercial Esquinero — Edificio Karina, El Batán">
 <meta property="og:description" content="165 m² en 2 plantas. Fachada de vidrio = valla publicitaria propia. Seguridad 24/7. $950/mes todo incluido.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://neyt.github.io/local-karina-3/img/foto1.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,6 +49,10 @@
   .dato .lbl{font-size:.95rem;color:#5b6672}
 
   .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .galeria{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+  .galeria a{display:block;border-radius:12px;overflow:hidden;box-shadow:0 4px 14px rgba(15,43,70,.14);aspect-ratio:4/3;background:#e3e8ee}
+  .galeria img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .25s}
+  .galeria a:hover img{transform:scale(1.04)}
   .video-wrap{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(15,43,70,.15);background:#000}
   .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 
@@ -105,6 +110,20 @@
 </section>
 
 <section class="alt">
+  <div class="container">
+    <h2>Fotos del local</h2>
+    <div class="galeria">
+      <a href="img/foto1.jpg" target="_blank" rel="noopener"><img src="img/foto1.jpg" alt="Local Karina 3 - vista 1" loading="lazy"></a>
+      <a href="img/foto2.jpg" target="_blank" rel="noopener"><img src="img/foto2.jpg" alt="Local Karina 3 - vista 2" loading="lazy"></a>
+      <a href="img/foto3.jpg" target="_blank" rel="noopener"><img src="img/foto3.jpg" alt="Local Karina 3 - vista 3" loading="lazy"></a>
+      <a href="img/foto4.jpg" target="_blank" rel="noopener"><img src="img/foto4.jpg" alt="Local Karina 3 - vista 4" loading="lazy"></a>
+      <a href="img/foto5.jpg" target="_blank" rel="noopener"><img src="img/foto5.jpg" alt="Local Karina 3 - vista 5" loading="lazy"></a>
+      <a href="img/foto6.jpg" target="_blank" rel="noopener"><img src="img/foto6.jpg" alt="Local Karina 3 - vista 6" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section>
   <div class="container">
     <h2>Recorre el local en video</h2>
     <div class="videos">
