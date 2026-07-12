@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Local Comercial en Arriendo — Edificio Karina, El Batán, Quito</title>
+<meta name="description" content="Local comercial esquinero de 165 m² en Av. Gaspar de Villarroel y Av. 6 de Diciembre, El Batán, Quito. Fachada-valla publicitaria, seguridad 24/7, $1,300/mes todo incluido.">
+<meta property="og:title" content="Local Comercial Esquinero — Edificio Karina, El Batán">
+<meta property="og:description" content="165 m² en 2 plantas. Fachada de vidrio = valla publicitaria propia. Seguridad 24/7. $1,300/mes todo incluido.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "RealEstateListing",
+  "name": "Local Comercial Edificio Karina - Local 3",
+  "description": "Local comercial esquinero de 165.20 m² en dos plantas, Av. Gaspar de Villarroel E10-280 y Av. 6 de Diciembre, El Batán, Quito.",
+  "address": {"@type": "PostalAddress","streetAddress": "Av. Gaspar de Villarroel E10-280 y Av. 6 de Diciembre","addressLocality": "Quito","addressRegion": "Pichincha","addressCountry": "EC"},
+  "geo": {"@type": "GeoCoordinates","latitude": -0.17121,"longitude": -78.47576}
+}
+</script>
+<style>
+  :root{
+    --azul:#0f2b46; --azul2:#16405f; --dorado:#c9a227; --gris:#f4f6f8;
+    --texto:#2a2f36; --blanco:#ffffff; --verde:#25d366;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;color:var(--texto);line-height:1.6;background:var(--blanco)}
+  .container{max-width:1080px;margin:0 auto;padding:0 20px}
+
+  header{background:linear-gradient(135deg,var(--azul) 0%,var(--azul2) 100%);color:#fff;padding:64px 0 56px;text-align:center}
+  header .badge{display:inline-block;background:var(--dorado);color:#1c1c1c;font-weight:700;letter-spacing:.08em;font-size:.8rem;padding:6px 16px;border-radius:999px;text-transform:uppercase;margin-bottom:18px}
+  header h1{font-size:clamp(1.7rem,4vw,2.7rem);font-weight:800;margin-bottom:10px}
+  header p.sub{font-size:1.15rem;opacity:.92;max-width:720px;margin:0 auto 26px}
+  .precio{font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:800;color:var(--dorado)}
+  .precio small{font-size:1rem;color:#fff;font-weight:400;opacity:.9}
+  .cta{display:inline-block;margin:26px 8px 0;background:var(--verde);color:#fff;font-weight:700;font-size:1.05rem;padding:14px 30px;border-radius:8px;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:transform .15s}
+  .cta:hover{transform:translateY(-2px)}
+  .cta.sec{background:transparent;border:2px solid #fff}
+
+  section{padding:56px 0}
+  section.alt{background:var(--gris)}
+  h2{font-size:1.7rem;color:var(--azul);margin-bottom:28px;text-align:center}
+  h2:after{content:"";display:block;width:64px;height:4px;background:var(--dorado);margin:12px auto 0;border-radius:2px}
+
+  .datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .dato{background:#fff;border:1px solid #e3e8ee;border-radius:12px;padding:22px;text-align:center;box-shadow:0 2px 8px rgba(15,43,70,.06)}
+  .dato .num{font-size:1.5rem;font-weight:800;color:var(--azul)}
+  .dato .lbl{font-size:.95rem;color:#5b6672}
+
+  .videos{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .video-wrap{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;box-shadow:0 4px 16px rgba(15,43,70,.15);background:#000}
+  .video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+
+  .valla{background:linear-gradient(135deg,#1c1c1c,#3a2f10);color:#fff;border-radius:16px;padding:40px;display:grid;grid-template-columns:1fr;gap:14px}
+  .valla h3{color:var(--dorado);font-size:1.4rem}
+  .valla .destacado{font-size:1.1rem;background:rgba(201,162,39,.15);border-left:4px solid var(--dorado);padding:14px 18px;border-radius:0 8px 8px 0}
+
+  ul.check{list-style:none}
+  ul.check li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed #dfe5ec;font-size:1.02rem}
+  ul.check li:before{content:"✓";position:absolute;left:4px;color:var(--dorado);font-weight:800;font-size:1.1rem}
+  .dos-col{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;align-items:start}
+
+  .perfil{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .chip{background:#fff;border:1.5px solid var(--azul);color:var(--azul);border-radius:999px;padding:8px 18px;font-weight:600;font-size:.95rem}
+
+  .mapa iframe{width:100%;height:380px;border:0;border-radius:12px;box-shadow:0 4px 16px rgba(15,43,70,.12)}
+
+  .faq details{background:#fff;border:1px solid #e3e8ee;border-radius:10px;margin-bottom:12px;padding:16px 20px}
+  .faq summary{font-weight:700;color:var(--azul);cursor:pointer}
+  .faq p{margin-top:10px;color:#4a5460}
+
+  footer{background:var(--azul);color:#fff;text-align:center;padding:44px 0}
+  footer a{color:var(--dorado);text-decoration:none;font-weight:700}
+  .wa-float{position:fixed;right:18px;bottom:18px;background:var(--verde);color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.9rem;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3);z-index:99}
+  .nota{font-size:.85rem;color:#7a8593;text-align:center;margin-top:18px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <span class="badge">Se Arrienda · El Batán · Quito</span>
+    <h1>Local Comercial Esquinero — Edificio Karina</h1>
+    <p class="sub">Av. Gaspar de Villarroel E10-280 y Av. 6 de Diciembre · La esquina que trabaja como valla publicitaria para tu marca, 24/7.</p>
+    <div class="precio">$1,300 <small>/mes todo incluido (canon + alícuota)</small></div>
+    <div>
+      <a class="cta" href="https://wa.me/593981872561?text=Hola%2C%20me%20interesa%20el%20local%20del%20Edificio%20Karina%20(Gaspar%20de%20Villarroel%20y%206%20de%20Diciembre)" target="_blank" rel="noopener">💬 WhatsApp: agenda tu visita</a>
+      <a class="cta sec" href="tel:+593981872561">📞 098 187 2561</a>
+    </div>
+  </div>
+</header>
+
+<section>
+  <div class="container">
+    <h2>Datos del local</h2>
+    <div class="datos">
+      <div class="dato"><div class="num">165.20 m²</div><div class="lbl">escriturados (~180 m² útiles medidos)</div></div>
+      <div class="dato"><div class="num">2 plantas</div><div class="lbl">planta baja + mezzanine, acceso independiente</div></div>
+      <div class="dato"><div class="num">6 m</div><div class="lbl">de altura interior · 2 baños</div></div>
+      <div class="dato"><div class="num">Esquinero</div><div class="lbl">doble frente en avenidas de alto tráfico</div></div>
+      <div class="dato"><div class="num">24/7</div><div class="lbl">monitoreo privado, alarmas y guardianía permanente</div></div>
+      <div class="dato"><div class="num">Parqueo</div><div class="lbl">puestos asignados en la iglesia frente al edificio</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container">
+    <h2>Recorre el local en video</h2>
+    <div class="videos">
+      <div class="video-wrap"><iframe src="https://drive.google.com/file/d/1W378qVyJWh_Oqc-NKm55cvSu5i_tJ1Mz/preview" allow="autoplay; fullscreen" loading="lazy" title="Video 1 - Local Karina 3"></iframe></div>
+      <div class="video-wrap"><iframe src="https://drive.google.com/file/d/1D8WspLNFSuQUKxAE8iYQtoRHNaPMYKUu/preview" allow="autoplay; fullscreen" loading="lazy" title="Video 2 - Local Karina 3"></iframe></div>
+      <div class="video-wrap"><iframe src="https://drive.google.com/file/d/1dBrl2SdPnu-vP3Bv1i25gXvhNVtufu-g/preview" allow="autoplay; fullscreen" loading="lazy" title="Video 3 - Local Karina 3"></iframe></div>
+    </div>
+    <p class="nota">Si un video no carga, ábrelo directamente desde el enlace de WhatsApp — con gusto te enviamos el recorrido completo.</p>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="valla">
+      <h3>📣 Valor agregado: tu fachada es una valla publicitaria</h3>
+      <p>Todo el frente de vidrio sobre la Av. Gaspar de Villarroel puede funcionar como una gigantesca pancarta publicitaria con vinilo microperforado: desde adentro se ve hacia afuera; desde la calle, tu marca se exhibe a todo color ante <strong>miles de vehículos y peatones cada día</strong>.</p>
+      <div class="destacado">El área aprovechable equivale a ~1/3 de una valla estándar de 8×4 m. Una valla en el norte de Quito se arrienda entre <strong>$500 y $1,250 mensuales</strong>: esa exposición está incluida en tu arriendo, sin permisos municipales adicionales ni estructura metálica.</div>
+      <p>Publicidad permanente en una de las esquinas más visibles del sector El Batán — frente a Primax Los Sauces, a minutos de Quicentro Shopping, el Ministerio del Deporte y la UDLA.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container dos-col">
+    <div>
+      <h2>Seguridad premium incluida</h2>
+      <ul class="check">
+        <li>Monitoreo privado 24/7</li>
+        <li>Cámaras de vigilancia estratégicamente ubicadas</li>
+        <li>Sistema de alarmas activas</li>
+        <li>Luces automáticas controlables desde tu app</li>
+        <li>Guardianía permanente del edificio</li>
+        <li>Zona consolidada con todos los servicios e infraestructura</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Condiciones claras</h2>
+      <ul class="check">
+        <li>Arriendo: <strong>$1,300/mes todo incluido</strong> (canon + alícuota)</li>
+        <li>Alícuota de propiedad horizontal: 4.459%</li>
+        <li>También en venta: $165,000</li>
+        <li>Opción de <strong>arriendo con opción de compra</strong> (precio fijado hoy, 24 meses)</li>
+        <li>Trato directo con el propietario o vía corredor</li>
+        <li>Inquilinos precalificados: referencias comerciales verificables</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <h2>Ideal para negocios "destino"</h2>
+    <div class="perfil">
+      <span class="chip">🦷 Clínica dental / estética</span>
+      <span class="chip">🧘 Estudio de yoga / pilates</span>
+      <span class="chip">🏋️ Gimnasio boutique</span>
+      <span class="chip">💆 Spa / salón premium</span>
+      <span class="chip">📚 Academia de idiomas / tutorías</span>
+      <span class="chip">🛵 Franquicia con foco en delivery</span>
+      <span class="chip">🏢 Oficina comercial con showroom</span>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="container mapa">
+    <h2>Ubicación</h2>
+    <iframe src="https://maps.google.com/maps?hl=es&ll=-0.171362,-78.475561&q=-0.171222,-78.475405+(Edificio+Karina+-+Local+3)&z=18&output=embed" loading="lazy" title="Mapa - Edificio Karina"></iframe>
+  </div>
+</section>
+
+<section>
+  <div class="container faq">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Hay parqueaderos?</summary><p>El edificio no tiene estacionamientos propios, pero contamos con puestos asignados ya acordados en la iglesia cruzando la calle — a pasos del local.</p></details>
+    <details><summary>¿Qué incluye el valor de $1,300?</summary><p>Canon de arriendo y alícuota de condominio. Un solo pago mensual, sin sorpresas.</p></details>
+    <details><summary>¿Puedo comprar el local en lugar de arrendarlo?</summary><p>Sí: precio de venta $165,000. También ofrecemos arriendo con opción de compra a 24 meses con precio fijado desde hoy.</p></details>
+    <details><summary>¿Qué documentos piden para arrendar?</summary><p>Cédula/RUC, referencias comerciales verificables, respaldo bancario y garante. Trabajamos solo con clientes precalificados para asegurar una relación seria y de largo plazo.</p></details>
+    <details><summary>¿Desde cuándo está disponible?</summary><p>Disponibilidad inmediata.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p style="font-size:1.2rem;font-weight:700;margin-bottom:8px">¿Listo para que tu negocio florezca en la mejor esquina de El Batán?</p>
+    <p>📱 WhatsApp: <a href="https://wa.me/593981872561" target="_blank" rel="noopener">098 187 2561</a> · ✉️ <a href="mailto:ney123456789@gmail.com">ney123456789@gmail.com</a></p>
+    <p style="margin-top:14px;font-size:.85rem;opacity:.75">Edificio Karina · Av. Gaspar de Villarroel E10-280 y Av. 6 de Diciembre · Parroquia Chaupicruz, Quito, Ecuador</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/593981872561?text=Hola%2C%20vi%20la%20p%C3%A1gina%20del%20Local%20Karina%203%20y%20quiero%20m%C3%A1s%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+
+</body>
+</html>
